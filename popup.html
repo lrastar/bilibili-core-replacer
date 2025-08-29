@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+  <meta charset="UTF-8">
+  <title>B站 Core 替换</title>
+  <style>
+    body { font-family: sans-serif; width: 220px; padding: 10px; }
+    select, button { width: 100%; margin: 5px 0; padding: 6px; border-radius: 6px; }
+  </style>
+</head>
+<body>
+  <h3>选择 Core 版本</h3>
+  <select id="versionSelect">
+    <option value="2023-12-12">2023-12-12</option>
+    <option value="2023-12-14">2023-12-14</option>
+    <option value="2024-02-29">2024-02-29</option>
+    <option value="2024-07-23">2024-07-23</option>
+    <option value="2024-08-13">2024-08-13</option>
+    <option value="2024-09-24">2024-09-24</option>
+    <option value="2024-10-15">2024-10-15</option>
+  </select>
+  <button id="applyBtn">应用版本</button>
+  <button id="clearBtn">清理自定义版本</button>
+  <p id="status"></p>
+  <script src="popup.js"></script>
+</body>
+</html>
